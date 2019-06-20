@@ -1,4 +1,1 @@
-# roschat-docs
-Документация и пользователькое руководство сервера РОСЧАТ.
-
-### Описание программного интерфейса ботов: [roschat-bot-api](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api).
+See the [Readme](https://github.com/roschat/roschat-docs/blob/master/README.md) in the specification repo.
