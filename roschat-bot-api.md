@@ -15,7 +15,7 @@
 
 ## Открытие сессии
 
-* [start-bot](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-session-start-bot) - Открытие сессии бота по имени и сгенерированному ключу.
+* [start-bot](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-session-start-bot) - Открытие сессии бота.
 
 ## Обмен сообщениями
 
