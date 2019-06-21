@@ -27,12 +27,12 @@ _start-bot_ - запрос начала сессии от бота
 
 ## Пример
 
-### Запрос: 
+Запрос: 
 `
 (start-bot, {name: "testBot", token: "7312FA1BE2EA65D616703B901F"}, callback)
 `
 
-### Ответ: 
+Ответ: 
 `
 {error: "bad-token"}
 `
