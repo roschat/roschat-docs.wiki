@@ -28,4 +28,4 @@
 ## Клавиатура
 
 * [set-bot-keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-set-bot-keyboard) - Установка новой клавиатуры чата.
-* [bot-button-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-button-event) - Событие на нажатие кнопки клавиатуры (сообщения/чата)
+* [bot-button-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-button-event) - Нажатие кнопки клавиатуры
