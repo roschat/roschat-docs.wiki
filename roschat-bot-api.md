@@ -19,6 +19,13 @@
 
 ## Обмен сообщениями
 
+* [send-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-send-bot-message) - Отправка сообщения.
+* [bot-message-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-event) - Уведомление о новом сообщении от пользователя.
+* [bot-message-received](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-received) - Сообщение получено.
+* [bot-message-watched](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-watched) - Сообщение просмотрено.
+* [delete-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-message) - Сообщение удалено.
+
 ## Клавиатура
 
-
+* [set-bot-keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-set-bot-keyboard) - Установка новой клавиатуры чата.
+* [bot-button-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-button-event) - Событие на нажатие кнопки клавиатуры (сообщения/чата)
