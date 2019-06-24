@@ -20,7 +20,7 @@
 ## Обмен сообщениями
 
 * [send-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-send-bot-message) - Отправка сообщения.
-* [bot-message-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-event) - Входящие сообщения.
+* [bot-message-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-event) - Входящие сообщение.
 * [bot-message-received](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-received) - Сообщение получено.
 * [bot-message-watched](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-watched) - Сообщение просмотрено.
 * [delete-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-message) - Сообщение удалено.
