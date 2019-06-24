@@ -9,7 +9,7 @@ _send-bot-message_ - запрос отправки сообщения от бо�
 ## Параметры запроса
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
-| _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы ('user', 'group'). По умолчанию 'user'               |
+| _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы. По умолчанию 'user'|
 | _cid_      | int      | Идентификатор беседы                                            |
 | _dataType_ | dataType | Тип данных (text, data, unstored, system). По умолчанию text    |
 | _data_     | string   | Данные сообщения                                                |
