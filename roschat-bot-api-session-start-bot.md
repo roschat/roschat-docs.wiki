@@ -34,7 +34,7 @@ _start-bot_ - запрос начала сессии от бота
     }
   };
 
-  socket.broadcast.emit('start-bot', {
+  socket.emit('start-bot', {
     name:  "testBot",
     token: "7312FA1BE2EA65D616703B901F",
     callback
