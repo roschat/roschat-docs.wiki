@@ -27,5 +27,5 @@
 
 ## Клавиатура
 
-* [set-bot-keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-set-bot-keyboard) - Установка клавиатуры чата.
+* [set-bot-keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-set-bot-keyboard) - Изменение клавиатуры чата.
 * [bot-button-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-button-event) - Нажатие кнопки клавиатуры
