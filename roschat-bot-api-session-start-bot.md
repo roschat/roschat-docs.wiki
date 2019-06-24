@@ -27,10 +27,16 @@ _start-bot_ - запрос начала сессии от бота
 
 ## Пример
 
-### Запрос: 
-`("start-bot", {name: "testBot", token: "7312FA1BE2EA65D616703B901F"}, callback)`
+```ruby
+  var callback = function (data) {
+    if(data.error){ // error: "bad-token"
+      ...
+    }
+  };
 
-### Ответ: 
-`{error: "bad-token"}`
-
-
+  socket.broadcast.emit('start-bot', {
+    name:  "testBot",
+    token: "7312FA1BE2EA65D616703B901F",
+    callback
+  });
+```
