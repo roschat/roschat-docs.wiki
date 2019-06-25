@@ -82,6 +82,23 @@
 | _'poll'_           | dataBodyDataPoll        |
 
 ***
+
+# dataBodyDataText
+### Описание
+Расширенный формат текстового сообщения
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание             |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'text' |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+### Пример
+
+
+
+***
 # dataBodySystem
 ### Описание
 Системное сообщение
