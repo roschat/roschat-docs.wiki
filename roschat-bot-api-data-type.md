@@ -56,7 +56,13 @@ var keyboard = [
 | text      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Текст, отображаемый на кнопке |
 | callbackData      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Данные передаваемые боту при нажатии, по умолчанию пустое |
 | link      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Ссылка на внешние ресуры, по умолчанию пустое |
-
+### Пример
+```ruby
+var button = {
+  text: "я кнопка 1 1",
+  callbackData: "pressedButton1"
+};
+```
 ***
 # cidType
 ### Описание
