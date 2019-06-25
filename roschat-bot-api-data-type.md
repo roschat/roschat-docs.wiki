@@ -320,7 +320,7 @@ var dataImage = {
 | _preview_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Уменьшенная копия изображения 250×250 в формате base64 (не используется если указан _previewFile_) |
 | _previewFile_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером для уменьшенного изображения для видео), по умолчанию пустое |
 | _previewSize_ | [size](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#size) | Размеры уменьшенного изображения для видео. Используется если указан параметр _previewFile_ |
-| _duration_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Длительность видео в секундах |
+| _duration_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Продолжительность видео в секундах |
 | _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
@@ -331,6 +331,34 @@ var dataVideo = {
   extension: 'mpeg',
   file:'7b3d31d1-b279-47bd-9a17-f9108d43224b.enc',
   preview: 'vdCBvbmx5IGJ5IGhpcyByZWFzb24sIGJ1dCBi4321',
+  duration: 12
+};
+```
+
+***
+
+# dataBodyDataAudio
+### Описание
+Сообщение для пересылки видео.
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'audio' |
+| _size_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Размер файла в байтах |
+| _extension_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Расширение файла, по умолчанию пустое |
+| _file_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером |
+| _duration_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Продолжительность звукозаписи в секундах |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+var dataAudio = {
+  type: 'audio',
+  size: 32422,
+  extension: 'mp3',
+  file:'7b3d31d1-b279-47bd-9a17-f9108d43234452.enc'
   duration: 12
 };
 ```
