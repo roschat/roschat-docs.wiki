@@ -14,6 +14,18 @@
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
 ### Диапазон
 | Значение   | Описание             |
-|------------|----------------------|
-| _'user'_   | Пользователь         |
-| _'group'_  | Группа пользователей |
+
+***
+
+# dataMsgType
+### Описание
+Тип данных сообщения
+### Тип данных
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+### Диапазон
+| Значение     | Описание             |
+|--------------|----------------------|
+| _'text'_     | Текстовое сообщение  |
+| _'data'_     | Расширеный формат сообщения |
+| _'unstored'_ | Текстовое сообщение без записи в БД |
+| _'system'_   | Системное сообщение |
