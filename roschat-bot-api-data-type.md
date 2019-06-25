@@ -143,7 +143,7 @@ var button = {
 ```ruby
 var dataText = {
   type: 'text',
-  text: ''Привет, это я!',
+  text: 'Привет, это я!',
   keyboard:[ [{text:'я кнопка сообщения'}] ] 
 };
 ```
