@@ -420,8 +420,6 @@ var dataFile = {
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
-{type: 'poll', pollId:124, topic: 'Что это такое?',answers:['Это опрос','Это дерево','Затрудняюсь ответить']} 
-
 var dataPoll = {
   type: 'poll',
   pollId: 124,
