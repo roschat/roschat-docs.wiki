@@ -13,8 +13,10 @@
 ### Тип данных
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
 ### Диапазон
-| Значение   | Описание             |
-
+| Значение  | Описание             |
+|-----------|----------------------|
+| _'user'_  | Пользователь         |
+| _'group'_ | Группа пользователей |
 ***
 
 # dataType
