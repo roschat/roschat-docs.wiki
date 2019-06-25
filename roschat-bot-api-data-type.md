@@ -37,11 +37,12 @@
 ### Описание
 Данные сообщения
 ### Тип данных
-[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string), в зависимости от занчения [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype, имеет соответствующий формат сообщения.
+
 ### Диапазон
-| Значение     | Описание             |
+| dataType     | Формат сообщения     |
 |--------------|----------------------|
-| _'dataBody'_ | Текстовое сообщение  |
+| _'text'_     | Текстовое сообщение  |
 | _'data'_     | Расширеный формат сообщения |
 | _'unstored'_ | Текстовое сообщение без записи в БД |
 | _'system'_   | Системное сообщение |
