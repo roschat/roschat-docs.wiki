@@ -411,7 +411,6 @@ var dataFile = {
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
 
-pollId, topic, answers:[answer], keyboard 
 | Название  | Тип |  Описание      |
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'poll' |
