@@ -11,9 +11,25 @@ _delete-bot-message_ - удаление сообщения, запрос от б
 |------------|----------|-----------------------------------------------------------------|
 | _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
 
+## Параметры ответа
+| Название      | Тип    | Описание                         |
+|---------------|--------|----------------------------------|
+| _error_       | string | Ошибка. По умолчанию ошибок нет  |
+
+### Типы ошибок
+| Тип           | Описание                         |
+|---------------|----------------------------------|
+| _not-found_   | Сообщение не найдено  |
+| _unknown_     | Неизвестная ошибка               |
+
 ## Пример
+
 ```ruby
-  socket.on('delete-bot-message', function(data){
-    var id  = data.id   // 156
-  });
+  var callback = function (error) {
+    if(error){
+      var err = error; // 'not-found'
+    }
+  };
+
+  socket.emit('delete-bot-message', {id:  157}, callback);
 ```
