@@ -129,6 +129,77 @@ var button = {
 
 ***
 
+# dataBodyDataContact
+### Описание
+Сообщение для пересылки контакта
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'contact' |
+| _cid_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор контакта |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+### Пример
+```ruby
+var dataText = {
+  type: 'contact',
+  cid: 23,
+  text: 'Это контакт.',
+  keyboard:[ [{text:'я кнопка контакта'}] ] 
+};
+```
+
+***
+
+# dataBodyDataChannel
+### Описание
+Сообщение для пересылки канала
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'channel' |
+| _chId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор канала |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+### Пример
+```ruby
+var dataText = {
+  type: 'channel',
+  chId: 18,
+  text: 'Это канал.'
+};
+```
+
+***
+
+# dataBodyDataChannel
+### Описание
+Сообщение для пересылки канала
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'channel' |
+| _chId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор канала |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+### Пример
+```ruby
+var dataText = {
+  type: 'channel',
+  chId: 18,
+  text: 'Это канал.'
+};
+```
+***
+
+***
+
 # dataBodyDataText
 ### Описание
 Расширенный формат текстового сообщения
@@ -148,7 +219,6 @@ var dataText = {
   keyboard:[ [{text:'я кнопка контакта'}] ] 
 };
 ```
-
 
 ***
 # dataBodySystem
