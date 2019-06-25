@@ -145,7 +145,7 @@ var button = {
 var dataText = {
   type: 'text',
   text: 'Привет, это я!!!',
-  keyboard:[ [{text:«я кнопка контакта»}] ] 
+  keyboard:[ [{text:'я кнопка контакта'}] ] 
 };
 ```
 
