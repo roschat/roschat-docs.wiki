@@ -31,9 +31,9 @@
 ### Пример
 ```ruby
 var keyboard = [
-  [{text:«я кнопка 1 1»,callbackData:«pressedButton1»},{text:«я кнопка 1 2»}],
-  [{text:«я кнопка 2 1»,callbackData:«pressedButton2»}],
-  [{text:«я кнопка 2 1»,link:«yandex.ru»}]
+  [{text: 'я кнопка 1 1', callbackData: 'pressedButton1'},{text: 'я кнопка 1 2'}],
+  [{text: 'я кнопка 2 1', callbackData: 'pressedButton2'}],
+  [{text: 'я кнопка 2 1', link:'yandex.ru'}]
 ];
 ```
 ***
@@ -59,8 +59,8 @@ var keyboard = [
 ### Пример
 ```ruby
 var button = {
-  text: "я кнопка 1 1",
-  callbackData: "pressedButton1"
+  text: 'я кнопка 1 1',
+  callbackData: 'pressedButton1'
 };
 ```
 ***
