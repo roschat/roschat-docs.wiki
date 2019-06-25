@@ -36,7 +36,6 @@ _start-bot_ - запрос начала сессии от бота
 
   socket.emit('start-bot', {
     name:  "testBot",
-    token: "7312FA1BE2EA65D616703B901F",
-    callback
-  });
+    token: "7312FA1BE2EA65D616703B901F"
+  }, callback);
 ```
