@@ -142,10 +142,9 @@ var button = {
 ### Пример
 ```ruby
 var dataText = {
-  type: 'contact',
-  cid: 23,
-  text: 'Это контакт.',
-  keyboard:[ [{text:'я кнопка контакта'}] ] 
+  type: 'text',
+  text: ''Привет, это я!',
+  keyboard:[ [{text:'я кнопка сообщения'}] ] 
 };
 ```
 
