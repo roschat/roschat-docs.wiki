@@ -37,6 +37,4 @@ _send-bot-message_ - отправка сообщения, запрос от бо
     dataType: 'data', 
     data: dataBody
   }, callback);
-
-
 ```
