@@ -28,9 +28,9 @@ _start-bot_ - начало сессии, запрос от бота
 ## Пример
 
 ```ruby
-  var callback = function (error) {
-    if(error){
-      var err = error; // "bad-token"
+  var callback = function (data) {
+    if(data.error){
+      var err = data.error; // "bad-token"
     }
   };
 
