@@ -55,7 +55,7 @@ var keyboard = [
 |-----------|-----|----------------|
 | text      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Текст, отображаемый на кнопке |
 | callbackData      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Данные передаваемые боту при нажатии, по умолчанию пустое |
-| link      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Ссылка на внешние ресуры, по умолчанию пустое |
+| link      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Ссылка на внешние ресурсы, по умолчанию пустое |
 ### Пример
 ```ruby
 var button = {
@@ -94,7 +94,7 @@ var button = {
 ### Описание
 Данные сообщения
 ### Тип данных
-[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string), в зависимости от занчения [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype), имеет соответствующий формат сообщения.
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string), в зависимости от значения [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype), имеет соответствующий формат сообщения.
 
 ### Диапазон
 | Заначение _dataType_ | Формат сообщения     |
