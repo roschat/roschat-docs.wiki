@@ -28,6 +28,19 @@
 Объект в формате [JSON](https://www.json.org/).
 
 ***
+# arrayString
+### Описание
+Массив строк [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string).
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var arrayString = [
+  ['Строка 1','Строка 2','Строка 3']
+];
+```
+
+***
 # keyboard
 ### Описание
 Клавиатура чата или сообщения.
@@ -339,7 +352,7 @@ var dataVideo = {
 
 # dataBodyDataAudio
 ### Описание
-Сообщение для пересылки видео.
+Сообщение для пересылки аудиофайла.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
@@ -349,20 +362,74 @@ var dataVideo = {
 | _size_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Размер файла в байтах |
 | _extension_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Расширение файла, по умолчанию пустое |
 | _file_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером |
-| _duration_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Продолжительность звукозаписи в секундах |
+| _duration_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Продолжительность аудиофайла в секундах |
 | _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
 var dataAudio = {
   type: 'audio',
-  size: 32422,
+  size: 14875,
   extension: 'mp3',
   file:'7b3d31d1-b279-47bd-9a17-f9108d43234452.enc'
-  duration: 12
+  duration: 58
 };
 ```
+***
 
+# dataBodyDataFile
+### Описание
+Сообщение для пересылки файла.
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'file' |
+| _size_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Размер файла в байтах |
+| _name_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла без расширения |
+| _extension_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Расширение файла, по умолчанию пустое |
+| _file_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+var dataFile = {
+  type: 'file',
+  size: 13399,
+  name: 'Финансовый отчет',
+  extension: 'doc',
+  file:'7b3d31d1-b279-47bd-9a17-f9108d43233242.enc'
+};
+```
+***
+
+# dataBodyDataPoll
+### Описание
+Сообщение для пересылки опроса.
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+
+pollId, topic, answers:[answer], keyboard 
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'poll' |
+| _pollId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор опроса |
+| _topic_   | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Заголовок опроса |
+| _answers_ | [arrayString](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#arrayString) | Массив вариантов ответа, максимум 6 ответов. |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+{type: 'poll', pollId:124, topic: 'Что это такое?',answers:['Это опрос','Это дерево','Затрудняюсь ответить']} 
+
+var dataPoll = {
+  type: 'poll',
+  pollId: 124,
+  topic: 'Что это такое?',
+  answers:['Это опрос','Это дерево','Затрудняюсь ответить']
+};
+```
 ***
 # dataBodySystem
 ### Описание
