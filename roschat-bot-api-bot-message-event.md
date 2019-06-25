@@ -20,11 +20,11 @@ _bot-message-event_ - входящие сообщение, событие от �
 
 ```ruby
   socket.on('bot-message-event', function(data){
-    var cidType  = data.cidType,   //undefined
-    var cid      = data.dataType,  //16
-    var dataType = data.dataType,  //'data'
-    var dataBody = data.data,      //'{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}'
-    var senderId = data.senderId,  //23
-    var replyId  = data.replyId    //undefined
+    var cidType  = data.cidType,   // undefined
+    var cid      = data.dataType,  // 16
+    var dataType = data.dataType,  // 'data'
+    var dataBody = data.data,      // '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}'
+    var senderId = data.senderId,  // 23
+    var replyId  = data.replyId    // undefined
   });
 ```
