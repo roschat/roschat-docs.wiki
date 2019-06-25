@@ -9,14 +9,14 @@ _start-bot_ - начало сессии, запрос от бота
 ## Параметры запроса
 | Название      | Тип    | Описание                  |
 |---------------|--------|---------------------------|
-| _name_        | string | Уникальное имя бота       |
-| _token_       | string | Ключ для авторизации бота |
+| _name_        | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Уникальное имя бота       |
+| _token_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ключ для авторизации бота |
 
 
 ## Параметры ответа
 | Название      | Тип    | Описание                         |
 |---------------|--------|----------------------------------|
-| _error_       | string | Ошибка. По умолчанию ошибок нет. |
+| _error_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ошибка. По умолчанию ошибок нет. |
 
 ### Типы ошибок
 | Тип           | Описание                         |
@@ -28,9 +28,9 @@ _start-bot_ - начало сессии, запрос от бота
 ## Пример
 
 ```ruby
-  var callback = function (data) {
-    if(data.error){ // error: "bad-token"
-      ...
+  var callback = function (error) {
+    if(error){
+      var err = error; // "bad-token"
     }
   };
 
