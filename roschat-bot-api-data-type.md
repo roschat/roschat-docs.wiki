@@ -439,9 +439,9 @@ var dataPoll = {
 | Заначение _type_      | Формат объекта            |
 |-----------------------|---------------------------|
 | _'chat-created'_      | [dataBodySystemChatCreated](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatCreated) |
-| _'chat-user-added'_   | [dataBodySystemChatAdded](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatAdded)       |
-| _'chat-user-changed'_ | [dataBodySystemChatChanged](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatChanged) |
-| _'chat-user-deleted'_ | [dataBodySystemChatDeleted](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatDeleted) |
+| _'chat-user-added'_   | [dataBodySystemChatUserAdded](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatUserAdded)       |
+| _'chat-user-changed'_ | [dataBodySystemChatUserChanged](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatUserChanged) |
+| _'chat-user-deleted'_ | [dataBodySystemChatUserDeleted](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatUserDeleted) |
 | _'chat-updated'_      | [dataBodySystemChatUpdated](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatUpdated) |
 
 ***
@@ -538,7 +538,6 @@ var userDeleted = {
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
-cid, title, icon, pinMessage 
 | Название  | Тип |  Описание      |
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-updated' |
