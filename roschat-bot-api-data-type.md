@@ -13,7 +13,7 @@
 ***
 # array
 ### Описание
-Массив объевтов.
+Массив объектов.
 
 ***
 
@@ -24,10 +24,31 @@
 ***
 # keyboard
 ### Описание
-Клавиатура чата и клавиатура сообщения.
-Клавиатура представляет из себя массив строк keyboardLine, каждая строка представляет из себя массив кнопок keyboardButton. 
+Клавиатура чата или сообщения.
+Клавиатура представляет из себя массив строк [keyboardLine](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboardLine), каждая строка представляет из себя массив кнопок [keyboardButton](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboardButton). 
 ### Тип данных
 [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+
+***
+# keyboardLine
+### Описание
+Строка клавиатуры чата или сообщения.
+Представляет из себя массив кнопок [keyboardButton](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboardButton). 
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+
+***
+# keyboardButton
+### Описание
+Кнопка клавиатуры чата или сообщения.. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| text      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Текст, отображаемый на кнопке |
+| callbackData      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Данные передаваемые боту при нажатии, по умолчанию пустое |
+| link      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Ссылка на внешние ресуры, по умолчанию пустое |
 
 ***
 # cidType
