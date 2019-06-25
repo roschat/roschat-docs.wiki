@@ -6,6 +6,12 @@
 
 ***
 
+# float
+### Описание
+32-битное число с плавающей запятой.
+
+***
+
 # string
 ### Описание
 Текстовая строка в кодировке UTF-8.
@@ -217,6 +223,31 @@ var dataText = {
   chId: 18,
   pubId: 192,
   text: 'Информация о публикации.'
+};
+```
+
+***
+
+# dataBodyDataLocation
+### Описание
+Сообщение для пересылки геопозиции.
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'location' |
+| _latitude_  | [float](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#float) | Широта заданой точки |
+| _longitude_ | [float](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#float) | Долгота заданой точки |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+var dataText = {
+  type: 'location',
+  latitude: 55.752905,
+  longitude: 37.617228,
+  text: 'Мы здесь.'
 };
 ```
 ***
