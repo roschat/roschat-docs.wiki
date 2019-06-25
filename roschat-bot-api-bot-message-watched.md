@@ -1,19 +1,35 @@
 # Bot-Message-Watched
 
 ## Описание
-Уведомление о просмотре сообщения адресатом
+Информирование сервера о просмотре сообщения
 
 ## Название
-_bot-message-watched_ - просмотр сообщения, событие от сервера
+_bot-message-watched_ - просмотр сообщения, запрос от бота
 
-## Параметры события
+## Параметры запроса
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
 | _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
 
+## Параметры ответа
+| Название      | Тип    | Описание                         |
+|---------------|--------|----------------------------------|
+| _error_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ошибка. По умолчанию ошибок нет  |
+
+### Типы ошибок
+| Тип           | Описание                         |
+|---------------|----------------------------------|
+| _not-found_   | Сообщение не найдено  |
+| _unknown_     | Неизвестная ошибка               |
+
 ## Пример
+
 ```ruby
-  socket.on('bot-message-watched', function(data){
-    var id  = data.id   // 156
-  });
+  var callback = function (error) {
+    if(error){
+      var err = error; // 'not-found'
+    }
+  };
+
+  socket.emit('bot-message-watched', {id: 157}, callback);
 ```
