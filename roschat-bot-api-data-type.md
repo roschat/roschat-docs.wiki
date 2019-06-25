@@ -93,7 +93,7 @@
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'text' |
 | _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
-| _keyboard_ | [[keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard)] | Клавиатура сообщения |
+| _keyboard_ | [ [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) ] | Клавиатура сообщения |
 ### Пример
 ```ruby
 var dataText = {
