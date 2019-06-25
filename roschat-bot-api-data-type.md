@@ -78,7 +78,7 @@ var button = {
 
 # dataType
 ### Описание
-Тип данных сообщения
+Тип данных сообщения.
 ### Тип данных
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
 ### Диапазон
@@ -92,7 +92,7 @@ var button = {
 ***
 # dataBody
 ### Описание
-Данные сообщения
+Данные сообщения.
 ### Тип данных
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string), в зависимости от значения [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype), имеет соответствующий формат сообщения.
 
@@ -108,7 +108,7 @@ var button = {
 ***
 # dataBodyData
 ### Описание
-Расширенный формат сообщения
+Расширенный формат сообщения.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object), в зависимости от значения поля _type_ внутри объекта, имеет соответствующий формат объекта.
 
@@ -131,7 +131,7 @@ var button = {
 
 # dataBodyDataContact
 ### Описание
-Сообщение для пересылки контакта
+Сообщение для пересылки контакта.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
@@ -155,7 +155,7 @@ var dataText = {
 
 # dataBodyDataChannel
 ### Описание
-Сообщение для пересылки канала
+Сообщение для пересылки канала.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
@@ -176,33 +176,33 @@ var dataText = {
 
 ***
 
-# dataBodyDataChannel
+# dataBodyDataPublication
 ### Описание
-Сообщение для пересылки канала
+Сообщение для пересылки публикации.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
-| Название  | Тип |  Описание      |
-|-----------|-----|----------------|
-| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'channel' |
-| _chId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор канала |
+| Название | Тип |  Описание      |
+|----------|-----|----------------|
+| _type_   | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'publication' |
+| _chId_   | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор канала |
+| _pubId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор публикации |
 | _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
 ### Пример
 ```ruby
 var dataText = {
-  type: 'channel',
+  type: 'publication',
   chId: 18,
-  text: 'Это канал.'
+  pubId: 192,
+  text: 'Информация о публикации.'
 };
 ```
-***
-
 ***
 
 # dataBodyDataText
 ### Описание
-Расширенный формат текстового сообщения
+Расширенный формат текстового сообщения.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
