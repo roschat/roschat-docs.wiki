@@ -448,24 +448,110 @@ var dataPoll = {
 
 # dataBodySystemChatCreated
 ### Описание
-Сообщение для пересылки опроса.
+Сообщение для оповещения о создании беседы.
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
-
 | Название  | Тип |  Описание      |
 |-----------|-----|----------------|
-| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'poll' |
-| _pollId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор опроса |
-| _topic_   | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Заголовок опроса |
-| _answers_ | [arrayString](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#arrayString) | Массив вариантов ответа, максимум 6 ответов. |
-| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-created' |
+| _cid_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор контакта создавшего беседу |
+
 ### Пример
 ```ruby
-var dataPoll = {
-  type: 'poll',
-  pollId: 124,
-  topic: 'Что это такое?',
-  answers:['Это опрос','Это дерево','Затрудняюсь ответить']
+var chatCreated = {
+  type: 'chat-created',
+  cid: 23
+};
+```
+***
+
+# dataBodySystemChatUserAdded
+### Описание
+Сообщение для оповещения о добавлении контакта в беседу 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-user-added' |
+| _cid_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор добавленного контакта |
+| _editorId_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор добавившего контакт |
+
+### Пример
+```ruby
+var userAdded = {
+  type: 'chat-user-added',
+  cid: 15,
+  editorId: 23
+};
+```
+***
+
+# dataBodySystemChatUserChanged 
+### Описание
+Сообщение для оповещения о изменении привелегий контакта в беседе 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-user-changed' |
+| _cid_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор измененного контакта |
+| _editorId_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор изменившего привилегии контакту |
+
+### Пример
+```ruby
+var userChanged = {
+  type: 'chat-user-changed',
+  cid: 15,
+  editorId: 23
+};
+```
+***
+
+# dataBodySystemChatUserDeleted
+### Описание
+Сообщение для оповещения о удалении контакта из беседы 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-user-deleted' |
+| _cid_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор удаленного контакта |
+| _editorId_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор далившего контакт, по умолчанию пустое - учатсник беседы вышел сам |
+
+### Пример
+```ruby
+var userDeleted = {
+  type: 'chat-user-deleted',
+  cid: 15,
+  editorId: 23
+};
+```
+***
+
+# dataBodySystemChatUpdated 
+### Описание
+Сообщение для оповещения о редактировании беседы 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+cid, title, icon, pinMessage 
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-updated' |
+| _cid_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор контакта изменившего беседу |
+| _title_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Название беседы, по умолчанию пустое |
+| _icon_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла, логотип чата, по умолчанию пустое |
+| _pinMessage_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Идентификатор прикреплённого сообщения, по умолчанию пустое |
+
+### Пример
+```ruby
+var сhatUpdated = {
+  type: 'chat-updated',
+  cid: 15,
+  title: 'Новое название беседы.'
 };
 ```
