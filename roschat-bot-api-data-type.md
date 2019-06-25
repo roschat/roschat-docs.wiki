@@ -11,7 +11,7 @@
 ### Описание
 Тип идентификатора пользователя.
 ### Тип данных
-[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type/_edit#string)
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
 ### Диапазон
 | Значение   | Описание             |
 |------------|----------------------|
