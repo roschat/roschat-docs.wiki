@@ -520,7 +520,7 @@ var userChanged = {
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'chat-user-deleted' |
 | _cid_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор удаленного контакта |
-| _editorId_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор далившего контакт, по умолчанию пустое - учатсник беседы вышел сам |
+| _editorId_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор удалившего контакт, по умолчанию пустое - учатсник беседы вышел сам |
 
 ### Пример
 ```ruby
