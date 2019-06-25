@@ -110,7 +110,7 @@ var button = {
 ### Описание
 Расширенный формат сообщения
 ### Тип данных
-[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object), в зависимости от значения поля 'type' внутри объекта, имеет соответствующий формат объекта.
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object), в зависимости от значения поля _type_ внутри объекта, имеет соответствующий формат объекта.
 
 ### Диапазон
 
@@ -155,7 +155,7 @@ var dataText = {
 ### Описание
 Системное сообщение
 ### Тип данных
-[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object), в зависимости от значения поля 'type' внутри объекта, имеет соответствующий формат объекта.
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object), в зависимости от значения поля _type_ внутри объекта, имеет соответствующий формат объекта.
 
 ### Диапазон
 
