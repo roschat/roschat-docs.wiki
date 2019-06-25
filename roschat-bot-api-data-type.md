@@ -40,12 +40,12 @@
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string), в зависимости от занчения [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype), имеет соответствующий формат сообщения.
 
 ### Диапазон
-| dataType     | Формат сообщения     |
-|--------------|----------------------|
-| _'text'_     | Текстовое сообщение  |
-| _'data'_     | Cериализованным JSON-объект dataBodyData |
-| _'unstored'_ | Текстовое сообщение без записи в БД |
-| _'system'_   | Системное сообщение |
+| Заначение _dataType_ | Формат сообщения     |
+|----------------------|----------------------|
+| _'text'_             | Текстовое сообщение  |
+| _'data'_             | Cериализованным JSON-объект dataBodyData |
+| _'unstored'_         | Текстовое сообщение без записи в БД |
+| _'system'_           | Системное сообщение |
 
 
 ***
@@ -53,13 +53,19 @@
 ### Описание
 Расширенный формат сообщения
 ### Тип данных
-object
+object, в зависимости от занчения поля 'type', имеет соответсвующий формат объекта.
 
-### Параметры
+### Диапазон
 
-| Значение     | Тип | Описание            |
-|--------------|-----|---------------------|
-| _'text'_     |     |Текстовое сообщение  |
-| _'data'_     | Cериализованным JSON-объект dataBodyData |
-| _'unstored'_ | Текстовое сообщение без записи в БД |
-| _'system'_   | Системное сообщение |
+| Заначение _type_   | Формат объекта          |
+|--------------------|-------------------------|
+| _'text'_           | dataBodyDataText        |
+| _'contact'_        | dataBodyDataContact     |
+| _'channel'_        | dataBodyDataChannel     |
+| _'publication'_    | dataBodyDataPublication |
+| _'location'_       | dataBodyDataLocation    |
+| _'image'_          | dataBodyDataImage       |
+| _'video'_          | dataBodyDataVideo       |
+| _'audio'_          | dataBodyDataAudio       |
+| _'file'_           | dataBodyDataFile        |
+| _'poll'_           | dataBodyDataPoll        |
