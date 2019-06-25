@@ -25,9 +25,9 @@ _bot-message-received_ - получение сообщения, запрос о�
 ## Пример
 
 ```ruby
-  var callback = function (error) {
-    if(error){
-      var err = error; // 'not-found'
+  var callback = function (data) {
+    if(data.error){
+      var err = data.error; // 'not-found'
     }
   };
 
