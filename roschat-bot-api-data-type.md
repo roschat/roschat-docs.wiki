@@ -28,7 +28,14 @@
 Клавиатура представляет из себя массив строк [keyboardLine](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboardLine), каждая строка представляет из себя массив кнопок [keyboardButton](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboardButton). 
 ### Тип данных
 [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
-
+### Пример
+```ruby
+var keyboard = [
+  [{text:«я кнопка 1 1»,callbackData:«pressedButton1»},{text:«я кнопка 1 2»}],
+  [{text:«я кнопка 2 1»,callbackData:«pressedButton2»}],
+  [{text:«я кнопка 2 1»,link:«yandex.ru»}]
+];
+```
 ***
 # keyboardLine
 ### Описание
@@ -40,7 +47,7 @@
 ***
 # keyboardButton
 ### Описание
-Кнопка клавиатуры чата или сообщения.. 
+Кнопка клавиатуры чата или сообщения. 
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
