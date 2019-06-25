@@ -31,5 +31,5 @@ _delete-bot-message_ - удаление сообщения, запрос от б
     }
   };
 
-  socket.emit('delete-bot-message', {id:  157}, callback);
+  socket.emit('delete-bot-message', {id: 157}, callback);
 ```
