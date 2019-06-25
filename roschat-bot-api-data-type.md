@@ -69,7 +69,30 @@ var button = {
   callbackData: 'pressedButton1'
 };
 ```
+
 ***
+
+# size
+### Описание
+Линейный размер данных. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| w         | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | w - ширина |
+| h         | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | h - высота |
+
+### Пример
+```ruby
+var size = {
+  w: 250,
+  h: 250
+};
+```
+
+***
+
 # cidType
 ### Описание
 Тип идентификатора пользователя.
@@ -170,7 +193,7 @@ var dataText = {
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
-var dataText = {
+var dataContact = {
   type: 'contact',
   cid: 23,
   text: 'Это контакт.',
@@ -194,7 +217,7 @@ var dataText = {
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
-var dataText = {
+var dataChannel = {
   type: 'channel',
   chId: 18,
   text: 'Это канал.'
@@ -218,7 +241,7 @@ var dataText = {
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
-var dataText = {
+var dataPub = {
   type: 'publication',
   chId: 18,
   pubId: 192,
@@ -243,7 +266,7 @@ var dataText = {
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
-var dataText = {
+var dataLoc = {
   type: 'location',
   latitude: 55.752905,
   longitude: 37.617228,
@@ -266,12 +289,12 @@ var dataText = {
 | _file_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером |
 | _preview_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Уменьшенная копия изображения 250×250 в формате base64 (не используется если указан _previewFile_) |
 | _previewFile_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером для уменьшенного изображения), по умолчанию пустое |
-| _previewSize_ | [dataSize](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataSize) | Размеры уменьшенного изображения. Используется если указан параметр _previewFile_ |
+| _previewSize_ | [size](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#size) | Размеры уменьшенного изображения. Используется если указан параметр _previewFile_ |
 | _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
 | _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
-var dataText = {
+var dataImage = {
   type: 'Image',
   size: 2048,
   extension: 'jpeg',
