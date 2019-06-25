@@ -251,6 +251,38 @@ var dataText = {
 };
 ```
 ***
+
+# dataBodyDataImage
+### Описание
+Сообщение для пересылки изображения.
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+size, extension, key, file, previewFile, previewSize:{w,h}, preview
+
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'image' |
+| _size_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Размер файла в байтах |
+| _extension_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Расширение файла, по умолчанию пустое |
+| _file_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером |
+| _preview_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Уменьшенная копия изображения 250×250 в формате base64 (не используется если указан _previewFile_) |
+| _previewFile_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Имя файла присвоенное сервером для уменьшенного изображения), по умолчанию пустое |
+| _previewSize_ | [dataSize](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataSize) | Размеры уменьшенного изображения. Используется если указан параметр _previewFile_ |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+var dataText = {
+  type: 'Image',
+  size: 2048,
+  extension: 'jpeg',
+  file:'7b3d31d1-b279-47bd-9a17-f9108d46a24b.enc',
+  preview: 'vdCBvbmx5IGJ5IGhpcyByZWFzb24sIGJ1dCBieSB0'
+};
+```
+
+***
 # dataBodySystem
 ### Описание
 Системное сообщение
