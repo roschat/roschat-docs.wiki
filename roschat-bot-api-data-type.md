@@ -47,10 +47,10 @@
 ### Диапазон
 | Заначение _dataType_ | Формат сообщения     |
 |----------------------|----------------------|
-| _'text'_             | Текстовое сообщение -  |
+| _'text'_             | Текстовое сообщение [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)  |
 | _'data'_             | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databodydata) |
-| _'unstored'_         |  Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databodydata) |
-| _'system'_           | Системное сообщение |
+| _'unstored'_         | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databodydata) |
+| _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databodysystem) |
 
 
 ***
@@ -74,3 +74,20 @@ object, в зависимости от значения поля 'type' внут
 | _'audio'_          | dataBodyDataAudio       |
 | _'file'_           | dataBodyDataFile        |
 | _'poll'_           | dataBodyDataPoll        |
+
+***
+# dataBodySystem
+### Описание
+Системное сообщение
+### Тип данных
+object, в зависимости от значения поля 'type' внутри объекта, имеет соответствующий формат объекта.
+
+### Диапазон
+
+| Заначение _type_      | Формат объекта            |
+|-----------------------|---------------------------|
+| _'chat-created'_      | dataBodySystemChatCreated |
+| _'chat-user-added'_   | dataBodySystemChatAdded   |
+| _'chat-user-changed'_ | dataBodySystemChatChanged |
+| _'chat-user-deleted'_ | dataBodySystemChatDeleted |
+| _'chat-updated'_      | dataBodySystemChatUpdated |
