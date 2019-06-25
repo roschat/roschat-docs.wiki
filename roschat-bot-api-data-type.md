@@ -258,8 +258,6 @@ var dataText = {
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
-size, extension, key, file, previewFile, previewSize:{w,h}, preview
-
 | Название  | Тип |  Описание      |
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'image' |
