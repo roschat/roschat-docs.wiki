@@ -1,0 +1,30 @@
+# Bot-Message-Event
+
+## Описание
+Уведомление о входящем сообщении
+
+## Название
+_bot-message-event_ - событие новое сообщение от сервера
+
+## Параметры события
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
+| _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы. По умолчанию 'user'|
+| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы                                            |
+| _dataType_ | [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype) | Тип данных сообщения. По умолчанию 'text'    |
+| _data_     | [dataBody](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databody)   | Данные сообщения                                                |
+| _senderId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор контакта отправителя. Отсутствует для системных сообщений [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
+| _replyId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения, на которое сформирован ответ.  По умолчанию отсутствует |
+
+## Пример
+
+```ruby
+  socket.on('bot-message-event', function(data){
+    var cidType  = data.cidType,   //'user'
+    var cid      = data.dataType,  //16
+    var dataType = data.dataType,  //'data'
+    var dataBody = data.data,      //
+    var senderId = data.senderId,  //23
+    var replyId  = data.replyId    //undefined
+  });
+```
