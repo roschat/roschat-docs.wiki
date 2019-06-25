@@ -438,8 +438,34 @@ var dataPoll = {
 
 | Заначение _type_      | Формат объекта            |
 |-----------------------|---------------------------|
-| _'chat-created'_      | dataBodySystemChatCreated |
-| _'chat-user-added'_   | dataBodySystemChatAdded   |
-| _'chat-user-changed'_ | dataBodySystemChatChanged |
-| _'chat-user-deleted'_ | dataBodySystemChatDeleted |
-| _'chat-updated'_      | dataBodySystemChatUpdated |
+| _'chat-created'_      | [dataBodySystemChatCreated](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatCreated) |
+| _'chat-user-added'_   | [dataBodySystemChatAdded](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatAdded)       |
+| _'chat-user-changed'_ | [dataBodySystemChatChanged](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatChanged) |
+| _'chat-user-deleted'_ | [dataBodySystemChatDeleted](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatDeleted) |
+| _'chat-updated'_      | [dataBodySystemChatUpdated](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodySystemChatUpdated) |
+
+***
+
+# dataBodySystemChatCreated
+### Описание
+Сообщение для пересылки опроса.
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'poll' |
+| _pollId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор опроса |
+| _topic_   | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Заголовок опроса |
+| _answers_ | [arrayString](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#arrayString) | Массив вариантов ответа, максимум 6 ответов. |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+var dataPoll = {
+  type: 'poll',
+  pollId: 124,
+  topic: 'Что это такое?',
+  answers:['Это опрос','Это дерево','Затрудняюсь ответить']
+};
+```
