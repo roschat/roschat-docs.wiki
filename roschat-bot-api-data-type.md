@@ -126,6 +126,28 @@ var button = {
 | _'audio'_          | [dataBodyDataAudio](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataAudio)|
 | _'file'_           | [dataBodyDataFile](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataFile)|
 | _'poll'_           | [dataBodyDataPoll](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataPoll)|
+***
+
+# dataBodyDataText
+### Описание
+Расширенный формат текстового сообщения
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'text' |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
+### Пример
+```ruby
+var dataText = {
+  type: 'contact',
+  cid: 23,
+  text: 'Это контакт.',
+  keyboard:[ [{text:'я кнопка контакта'}] ] 
+};
+```
 
 ***
 
@@ -139,8 +161,8 @@ var button = {
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'contact' |
 | _cid_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор контакта |
-| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
-| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
 var dataText = {
@@ -163,8 +185,8 @@ var dataText = {
 |-----------|-----|----------------|
 | _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'channel' |
 | _chId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор канала |
-| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
-| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
 var dataText = {
@@ -187,8 +209,8 @@ var dataText = {
 | _type_   | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'publication' |
 | _chId_   | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор канала |
 | _pubId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор публикации |
-| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
-| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
+| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения, по умолчанию пустое |
+| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения, по умолчанию пустое |
 ### Пример
 ```ruby
 var dataText = {
@@ -198,28 +220,6 @@ var dataText = {
   text: 'Информация о публикации.'
 };
 ```
-***
-
-# dataBodyDataText
-### Описание
-Расширенный формат текстового сообщения.
-### Тип данных
-[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
-### Параметры
-| Название  | Тип |  Описание             |
-|-----------|-----|----------------|
-| _type_    | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Тип сообщения - 'text' |
-| _text_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Текст сообщения |
-| _keyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура сообщения |
-### Пример
-```ruby
-var dataText = {
-  type: 'text',
-  text: 'Привет, это я!!!',
-  keyboard:[ [{text:'я кнопка контакта'}] ] 
-};
-```
-
 ***
 # dataBodySystem
 ### Описание
