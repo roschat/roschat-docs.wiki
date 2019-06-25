@@ -33,7 +33,7 @@ _send-bot-message_ - запрос отправки сообщения от бо�
 
   socket.emit('send-bot-message', {
       dataType:  'data',
-      data: '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{text:\'я кнопка сообщения\'}] ]}'
+      data: '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}'
     },
     callback
   );
