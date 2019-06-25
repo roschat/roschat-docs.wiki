@@ -47,9 +47,9 @@
 ### Диапазон
 | Заначение _dataType_ | Формат сообщения     |
 |----------------------|----------------------|
-| _'text'_             | Текстовое сообщение  |
-| _'data'_             | Cериализованным JSON-объект dataBodyData |
-| _'unstored'_         | Текстовое сообщение без записи в БД |
+| _'text'_             | Текстовое сообщение -  |
+| _'data'_             | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databodydata) |
+| _'unstored'_         |  Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databodydata) |
 | _'system'_           | Системное сообщение |
 
 
