@@ -70,16 +70,16 @@
 
 | Заначение _type_   | Формат объекта          |
 |--------------------|-------------------------|
-| _'text'_           | dataBodyDataText        |
-| _'contact'_        | dataBodyDataContact     |
-| _'channel'_        | dataBodyDataChannel     |
-| _'publication'_    | dataBodyDataPublication |
-| _'location'_       | dataBodyDataLocation    |
-| _'image'_          | dataBodyDataImage       |
-| _'video'_          | dataBodyDataVideo       |
-| _'audio'_          | dataBodyDataAudio       |
-| _'file'_           | dataBodyDataFile        |
-| _'poll'_           | dataBodyDataPoll        |
+| _'text'_           | [dataBodyDataText](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataText) |
+| _'contact'_        | [dataBodyDataContact](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataContact) |
+| _'channel'_        | [dataBodyDataChannel](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataChannel) |
+| _'publication'_    | [dataBodyDataPublication](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataPublication)|
+| _'location'_       | [dataBodyDataLocation](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataLocation)|
+| _'image'_          | [dataBodyDataImage](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataImage)|
+| _'video'_          | [dataBodyDataVideo](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataVideo)|
+| _'audio'_          | [dataBodyDataAudio](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataAudio)|
+| _'file'_           | [dataBodyDataFile](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataFile)|
+| _'poll'_           | [dataBodyDataPoll](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#dataBodyDataPoll)|
 
 ***
 
