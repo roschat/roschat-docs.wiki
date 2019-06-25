@@ -12,7 +12,7 @@ _send-bot-message_ - запрос отправки сообщения от бо�
 | _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы. По умолчанию 'user'|
 | _cid_      | int      | Идентификатор беседы                                            |
 | _dataType_ | [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype) | Тип данных (text, data, unstored, system). По умолчанию text    |
-| _data_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)   | Данные сообщения                                                |
+| _data_     | [dataBody](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databody)   | Данные сообщения                                                |
 | _replyId_  | int      | ид. сообщения. Если id отсутствует, значит не удалось отправить |
 
 
