@@ -13,7 +13,7 @@
 
 После авторизации у разработчика появляется возможность создания учетной записи бота и генерации ключа для подключения к серверу. 
 
-Для определения параметров подключения к серверу РОСЧАТ по протоколу реализованному на [Socket.IO](https://github.com/socketio/socket.io), клиенту необходимо предварительно выполнить запрос [ajax/config.json](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http-ajax-config.json) по протоколу [http](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http). 
+Для определения параметров подключения к серверу РОСЧАТ по протоколу реализованному на [Socket.IO](https://github.com/socketio/socket.io), клиенту необходимо предварительно выполнить запрос [/ajax/config.json](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http-ajax-config.json) по протоколу [http](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http). 
 
 ## Открытие сессии
 
