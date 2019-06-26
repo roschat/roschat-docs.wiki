@@ -14,13 +14,7 @@ _bot-message-received_ - получение сообщения, запрос о�
 ## Параметры ответа
 | Название      | Тип    | Описание                         |
 |---------------|--------|----------------------------------|
-| _error_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ошибка. По умолчанию ошибок нет  |
-
-### Типы ошибок
-| Тип           | Описание                         |
-|---------------|----------------------------------|
-| _'not-found'_   | Сообщение не найдено  |
-| _'unknown'_     | Неизвестная ошибка               |
+| _error_       | [errorMessage](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-error#errorMessage) | Ошибка. По умолчанию ошибок нет  |
 
 ## Пример
 
