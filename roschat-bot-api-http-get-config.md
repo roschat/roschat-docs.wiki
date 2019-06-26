@@ -11,7 +11,7 @@
 
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
-| _webSocketsPort_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Порт протокола web-socket, для пересылки событий реализован на библиотеке [Socket.IO](https://github.com/socketio/socket.io)  |
+| _webSocketsPort_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Порт протокола web-socket, для пересылки событий реализованных на библиотеке [Socket.IO](https://github.com/socketio/socket.io)  |
 
 ## Пример
 ```ruby
