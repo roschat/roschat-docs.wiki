@@ -25,7 +25,7 @@ _bot-message-event_ - входящие сообщение, событие от �
     var cid      = data.cid,       // 16
     var id       = data.id,        // 156
     var dataType = data.dataType,  // 'data'
-    var dataBody = data.data,      // '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}'
+    var dataBody = data.data,      // '{\'type\': \'text\', \'text\': \'Привет, это я!\'}'
     var senderId = data.senderId,  // 23
     var replyId  = data.replyId    // undefined
   });
