@@ -12,18 +12,10 @@ _start-bot_ - начало сессии, запрос от бота
 | _name_        | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Уникальное имя бота       |
 | _token_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ключ для авторизации бота |
 
-
 ## Параметры ответа
 | Название      | Тип    | Описание                         |
 |---------------|--------|----------------------------------|
-| _error_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ошибка. По умолчанию ошибок нет. |
-
-### Типы ошибок
-| Тип           | Описание                         |
-|---------------|----------------------------------|
-| _'not-found'_   | Бот с заданным именем не найден  |
-| _'bad-token'_   | Неверный ключ авторизации        |
-| _'unknown'_     | Неизвестная ошибка               |
+| _error_       | [errorSession](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-error#errorSession) | Ошибка, по умолчанию ошибок нет. |
 
 ## Пример
 
