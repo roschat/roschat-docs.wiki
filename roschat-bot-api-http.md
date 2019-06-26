@@ -8,7 +8,7 @@ HTTP протокол используется для определения к�
 
 ### GET
 
-* [start-bot](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-session-start-bot) - Открытие сессии бота.
+* [getConfig](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http-get-config) - Запрос конфигурации для клиента.
 
 ### POST
 
