@@ -9,19 +9,9 @@ _bot-button-event_ - нажатие кнопки клавиатуры, собы�
 ## Параметры события
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
-| _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы. По умолчанию 'user'|
-| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы                                            |
-| _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
-| _replyId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения, на которое сформирован ответ.  По умолчанию отсутствует (клавиатура чата) |
-| _callbackData_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)      | Данные передаваемые боту при нажатии, по умолчанию отсутствует |
+| _webSocketsPort_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Порт протокола web-socket |
 
 ## Пример
-
 ```ruby
-  socket.on('bot-button-event', function(data){
-    var cidType      = data.cidType,     // undefined
-    var cid          = data.cid,         // 16
-    var replyId      = data.replyId,     // 156
-    var callbackData = data.callbackData // 'button_1'
-  });
+  {webSocketsPort: 8080} 
 ```
