@@ -14,5 +14,5 @@ HTTP протокол используется для определения к�
 
 ### POST
 
-* [/messages/data/](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http-post-messages-data) - Загрузка файла, для отправки в сообщении
+* [/messages/data/](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-http-post-messages-data) - Загрузка файла, для вложения в сообщение
 
