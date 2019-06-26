@@ -7,6 +7,8 @@
 _bot-button-event_ - нажатие кнопки клавиатуры, событие от сервера
 
 ## Параметры события
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
 | _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы. По умолчанию 'user'|
 | _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы                                            |
 | _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
