@@ -20,7 +20,6 @@ _set-bot-keyboard_ - клавиатуры чата, запрос от бота
 ## Пример
 
 ```ruby
-  var dataBody = '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}';
   socket.emit('set-bot-keyboard', {
     cid: 16,
     keyboard: [ [{ text:'я кнопка чата'}] ], 
