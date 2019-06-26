@@ -14,13 +14,7 @@ _delete-bot-message_ - удаление сообщения, запрос от б
 ## Параметры ответа
 | Название      | Тип    | Описание                         |
 |---------------|--------|----------------------------------|
-| _error_       | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Ошибка. По умолчанию ошибок нет  |
-
-### Типы ошибок
-| Тип           | Описание                         |
-|---------------|----------------------------------|
-| _'not-found'_   | Сообщение не найдено  |
-| _'unknown'_     | Неизвестная ошибка               |
+| _error_       | [errorMessage](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-error#errorMessage) | Ошибка, по умолчанию ошибок нет  |
 
 ## Пример
 
