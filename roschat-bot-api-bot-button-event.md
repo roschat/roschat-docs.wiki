@@ -17,5 +17,10 @@ _bot-button-event_ - нажатие кнопки клавиатуры, собы�
 
 ## Пример
 ```ruby
-  {webSocketsPort: 8080}
+  socket.on('bot-button-event', function(data){
+    var cidType      = data.cidType,     // undefined
+    var cid          = data.cid,         // 16
+    var replyId      = data.replyId,     // 156
+    var callbackData = data.callbackData // 'button_1'
+  });
 ```
