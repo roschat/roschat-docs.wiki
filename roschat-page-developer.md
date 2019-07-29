@@ -1,0 +1,1 @@
+![file:///home/mark/share-xp/bot_scr1.png](file:///home/mark/share-xp/bot_scr1.png)
