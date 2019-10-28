@@ -26,6 +26,7 @@
 * [bot-message-received](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-received) - Сообщение получено.
 * [bot-message-watched](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-watched) - Сообщение просмотрено.
 * [delete-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-message) - Сообщение удалено.
+* [delete-bot-conversation-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-conversation-event) - Событие удаления беседы с ботом.
 
 ## Клавиатура
 
