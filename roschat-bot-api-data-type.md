@@ -5,6 +5,11 @@
 32-битное знаковое целое число.
 
 ***
+# bool
+### Описание
+Логический тип данных.
+
+***
 
 # float
 ### Описание
@@ -155,3 +160,23 @@ var size = {
 | _'data'_             | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'unstored'_         | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
+
+***
+# acsLocationEntry
+### Описание
+Запись прохода через терминал СКУД. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| in        | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool) |  Вход/выход (true/false) |
+| time      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Время входа/выхода |
+
+### Пример
+```ruby
+var entry = {
+  in: true,
+  time: 1406045520
+};
+```
