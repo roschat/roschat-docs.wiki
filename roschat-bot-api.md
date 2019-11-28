@@ -35,4 +35,4 @@
 
 ## Система контроля и управления доступом (СКУД)
 
-* [bot-get-acs-info](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-get-acs-info) - Запрос информации о польщователе РОСЧАТ из СКУД.
+* [bot-get-acs-info](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-get-acs-info) - Запрос информации о пользователе РОСЧАТ из СКУД.
