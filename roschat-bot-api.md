@@ -32,3 +32,7 @@
 
 * [set-bot-keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-set-bot-keyboard) - Изменение клавиатуры чата.
 * [bot-button-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-button-event) - Нажатие кнопки клавиатуры
+
+## Система контроля и управления доступом (СКУД)
+
+* [bot-get-acs-info](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-get-acs-info) - Запрос информация о контакте из СКУД.
