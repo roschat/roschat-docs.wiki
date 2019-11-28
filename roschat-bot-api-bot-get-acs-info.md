@@ -15,8 +15,8 @@ _bot-get-acs-info_ - информации о пользователе из СК�
 ## Параметры ответа
 | Название  | Тип    | Описание                                                        |
 |-----------|--------|-----------------------------------------------------------------|
-| _locations_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#acs-locations)    | Информация о фиксации прохода пользоваьеля через терминал |
-| _journal_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#acs-journal)    | Журнал пользователя  |
+| _locations_      | [acsLocations](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#acsLocations)    | Информация о фиксации прохода пользоваьеля через терминал |
+| _journal_      | [acsJournal](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#acsJournal)    | Журнал пользователя  |
 
 ## Пример
 
