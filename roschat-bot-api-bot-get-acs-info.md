@@ -21,16 +21,12 @@ _bot-get-acs-info_ - информации о пользователе из СК�
 ## Пример
 
 ```ruby
-  var callback = function (data) {
-    if(!data.id){ // error
-      ...
+  var callback = function (info) {
+    if(!info){ // error
+      var locations = info.locations;//
+      var journal   = info.journal;  //
     }
   };
-  
-  var dataBody = '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}';
-  socket.emit('send-bot-message', { 
-    cid: 16,
-    dataType: 'data', 
-    data: dataBody
-  }, callback);
+  var cid = 16;
+  socket.emit('bot-get-acs-info', cid, callback);
 ```
