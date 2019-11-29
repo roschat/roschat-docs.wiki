@@ -162,7 +162,7 @@ var size = {
 | _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
 
 ***
-# acsLocationEntry
+# acsLocationsEntry
 ### Описание
 Запись прохода через терминал СКУД. 
 ### Тип данных
@@ -181,4 +181,18 @@ var entry = {
   time: 1406045520,
   name: 'Terminal A'
 };
+```
+***
+# acsLocations
+### Описание
+Статистика прохода пользователя через терминал СКУД.
+Представляет из себя массив записей [acsLocationsEntry](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#acsLocationsEntry). 
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var locations = [
+  { in: true, time: 1406045520, name: 'Terminal A' },
+  { in: false, time: 1406045780, name: 'Terminal A' }
+];
 ```
