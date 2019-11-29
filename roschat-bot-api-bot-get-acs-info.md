@@ -23,7 +23,7 @@ _bot-get-acs-info_ - информации о пользователе из СК�
 ```ruby
   var callback = function (info) {
     if(!info){ // error
-      var locations = info.locations;//
+      var locations = info.locations;// [ { in: true, time: 1406045520, name: 'Terminal A' } ]
       var journal   = info.journal;  //
     }
   };
