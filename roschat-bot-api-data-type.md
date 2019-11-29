@@ -196,3 +196,27 @@ var locations = [
   { in: false, time: 1406045780, name: 'Terminal A' }
 ];
 ```
+***
+# acsJournalEntry
+### Описание
+Запись в журнале СКУД. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| from      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) |  Дата начала |
+| to        | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) |  Дата завершения |
+| status    | [ascStatus](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#ascStatus) |  Статус |
+| text      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Краткое описание |
+| comment   | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Подробное описание  |
+
+### Пример
+```ruby
+var entry = {
+  from: 1406045520,
+  to: 1406545520,
+  status: 'sick',
+  text: 'Болезнь'
+};
+```
