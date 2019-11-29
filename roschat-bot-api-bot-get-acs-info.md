@@ -24,7 +24,7 @@ _bot-get-acs-info_ - информации о пользователе из СК�
   var callback = function (info) {
     if(!info){ // error
       var locations = info.locations;// [ { in: true, time: 1406045520, name: 'Terminal A' } ]
-      var journal   = info.journal;  //
+      var journal   = info.journal;  // [ { from: 1406045520, to: 1406545520, status: 'sick', text: 'Болезнь' } ]
     }
   };
   var cid = 16;
