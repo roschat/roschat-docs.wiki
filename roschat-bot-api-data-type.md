@@ -172,11 +172,13 @@ var size = {
 |-----------|-----|----------------|
 | in        | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool) |  Вход/выход (true/false) |
 | time      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) |  Время входа/выхода |
+| name      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Название терминала СКУД |
 
 ### Пример
 ```ruby
 var entry = {
   in: true,
-  time: 1406045520
+  time: 1406045520,
+  name: 'Terminal A'
 };
 ```
