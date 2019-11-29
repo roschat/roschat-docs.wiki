@@ -238,3 +238,17 @@ var entry = {
   text: 'Болезнь'
 };
 ```
+***
+# acsJournal
+### Описание
+Журнал пользователя СКУД.
+Представляет из себя массив записей [acsJournalEntry](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#acsJournalEntry). 
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var journal = [
+  { from: 1406045520, to: 1406545520, status: 'sick', text: 'Болезнь' },
+  { from: 1406012520, to: 1406534520, status: 'vacation', text: 'Отпуск' }
+];
+```
