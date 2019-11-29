@@ -197,6 +197,24 @@ var locations = [
 ];
 ```
 ***
+# ascStatus
+### Описание
+Статус пользователя в журнале СКУД.
+### Тип данных
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+### Диапазон
+| Значение         | Описание             |
+|------------------|----------------------|
+| _'meeting'_      | Деловая встреча      |
+| _'business'_     | Командировка         |
+| _'work-home'_    | Работа дома          |
+| _'education'_    | Обучение             |
+| _'vacation'_     | Отпуск               |
+| _'compensatory'_ | Отгул                |
+| _'sick'_         | Болезнь              |
+| _'other'_        | Другое               |
+
+***
 # acsJournalEntry
 ### Описание
 Запись в журнале СКУД. 
