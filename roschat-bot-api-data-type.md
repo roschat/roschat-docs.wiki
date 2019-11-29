@@ -171,7 +171,7 @@ var size = {
 | Название  | Тип |  Описание      |
 |-----------|-----|----------------|
 | in        | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool) |  Вход/выход (true/false) |
-| time      | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) |  Время входа/выхода |
+| time      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) |  Время входа/выхода |
 
 ### Пример
 ```ruby
