@@ -10,8 +10,8 @@ _bot-button-event_ - нажатие кнопки клавиатуры, собы�
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
 | _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы. По умолчанию 'user'|
-| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы                                            |
-| _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
+| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы |
+| _senderId_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор участника групповой беседы. Для типа беседы 'user' пустое |
 | _replyId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения, на которое сформирован ответ.  По умолчанию отсутствует (клавиатура чата) |
 | _callbackData_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)      | Данные передаваемые боту при нажатии, по умолчанию отсутствует |
 
