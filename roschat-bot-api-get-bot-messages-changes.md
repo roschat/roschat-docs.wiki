@@ -20,7 +20,7 @@ _get-bot-messages-changes_ - запрос изменений истории со
 ## Параметры ответа
 | Название  | Тип    | Описание                                                        |
 |-----------|--------|-----------------------------------------------------------------|
-| _list_ | [messageChangesList](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageDetailList) | Список изменений истории сообщений |
+| _list_ | [messageChangesList](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageChangesList) | Список изменений истории сообщений |
 
 ```ruby
   var callback = function (data) {
