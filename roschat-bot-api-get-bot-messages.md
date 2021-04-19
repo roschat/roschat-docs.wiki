@@ -16,4 +16,7 @@ _get-bot-messages_ - запрос истории сообщений, запро�
 | _endId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор, которым будет завершена выборка сообщений. Если 0 – то ограничения нет. По умолчанию 0. |
 | _count_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число запрашиваемых записей. Если 0 – то все записи. По умолчанию 0. |
 
-
+## Параметры ответа
+| Название  | Тип    | Описание                                                        |
+|-----------|--------|-----------------------------------------------------------------|
+| _list_    | [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#message)    | Список сообщений |
