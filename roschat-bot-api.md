@@ -36,7 +36,7 @@
 
 ## Беседы
 
-* [get-bot-chats-changes](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-chats-changes) - Запрос изменений списка бесед.
+* [get-bot-chats-changes](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-chats-changes) - Запрос изменений в списке бесед.
 * [get-bot-chats-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-get-bot-chats-last-revision) - Запрос последней ревизии бесед.
 
 ## Клавиатура
