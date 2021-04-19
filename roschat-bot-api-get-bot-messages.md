@@ -33,6 +33,7 @@ _get-bot-messages_ - запрос истории сообщений, запро�
       var dataBody = data[0].data,      // '{\'type\': \'text\', \'text\': \'Привет, это я!\'}'
       var senderId = data[0].senderId,  // 23
       var replyId  = data[0].replyId    // undefined
+      var time     = data[0].time       // 200
       var receivedTime = data[0].receivedTime  // 15
       var watchedTime  = data[0].watchedTime   // undefined
       var deletedTime  = data[0].deletedTime   // undefined
