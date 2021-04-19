@@ -213,7 +213,7 @@ var msg = {
   dataType: 'data',
   text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
   senderId: 23,
-  replyId: undefined,,
+  replyId: undefined,
   time: 200,
   receivedTime: 62,
   deletedTime: undefined
