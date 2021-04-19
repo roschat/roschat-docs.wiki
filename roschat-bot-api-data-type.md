@@ -46,6 +46,18 @@ var arrayString = [
 ```
 
 ***
+# arrayInt
+### Описание
+Массив целых чисел [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int).
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var arrayInt = [
+  [1,34,75]
+];
+```
+***
 # keyboard
 ### Описание
 Клавиатура чата или сообщения.
