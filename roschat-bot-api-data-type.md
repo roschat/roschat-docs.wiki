@@ -308,7 +308,7 @@ var contact = {
 ***
 # chatPrivilege
 ### Описание
-Привелегия контакта в групповом чате.
+Привелегия участника в групповом чате.
 ### Тип данных
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
 ### Диапазон
