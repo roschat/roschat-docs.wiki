@@ -296,7 +296,7 @@ var contacts = [{
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
 | _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор участника чата. |
-| _privilege_  | [chatPrivilege](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatPrivilege) | Привелегия контакта. По умолчанию 'user'. |
+| _privilege_  | [chatPrivilege](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatPrivilege) | Привелегия участника. По умолчанию 'user'. |
 
 ### Пример
 ```ruby
