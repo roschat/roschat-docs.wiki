@@ -174,6 +174,37 @@ var size = {
 | _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
 
 ***
+# chatList
+### Описание
+Список чатов.
+Список представляет из себя массив чатов [chat](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chat). 
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var list = [
+  cidType: 'group',
+  cid: 16,
+  rev: 48,
+  name: 'Group A', 
+  icon: '', 
+  contacts:[{cid:1, privilege:'admin'}], 
+  settings: {}
+  pinMessage: 0
+  chatKeyboard: undefined,
+  lastMessage: {
+    id: 156,
+    dataType: 'data',
+    text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
+    senderId: 23,
+    replyId: undefined,
+    time: 200,
+    receivedTime: 62,
+    deletedTime: undefined
+  }
+}];
+```
+***
 # messageList
 ### Описание
 Список сообщений.
