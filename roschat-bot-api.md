@@ -26,18 +26,18 @@
 * [bot-message-received](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-received) - Сообщение получено.
 * [bot-message-watched](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-bot-message-watched) - Сообщение просмотрено.
 * [delete-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-message) - Сообщение удалено.
-* [delete-bot-conversation-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-conversation-event) - Удаления беседы пользователем.
+* [delete-bot-conversation-event](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-delete-bot-conversation-event) - Удаления чата пользователем.
 * [get-bot-messages](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-messages) - Запрос истории сообщений.
 * [get-bot-message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-message) - Запрос сообщенийя.
-* [get-bot-message-details](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-message-details) - Запрос деталей сообщения для групповой беседы.
+* [get-bot-message-details](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-message-details) - Запрос деталей сообщения для группового чата.
 * [get-bot-messages-changes](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-messages-changes) - Запрос изменений в истории сообщений.
 * [get-bot-messages-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-messages-last-revision) - Запрос последней ревизии истории сообщений.
 * [get-bot-unwatched-messages](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-unwatched-messages) - Запрос входящих непросмотренных сообщений.
 
-## Беседы
+## Чаты
 
-* [get-bot-chats-changes](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-chats-changes) - Запрос изменений в списке бесед.
-* [get-bot-chats-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-get-bot-chats-last-revision) - Запрос последней ревизии бесед.
+* [get-bot-chats-changes](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-chats-changes) - Запрос изменений в списке чатов.
+* [get-bot-chats-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-get-bot-chats-last-revision) - Запрос последней ревизии чатов.
 
 ## Клавиатура
 
