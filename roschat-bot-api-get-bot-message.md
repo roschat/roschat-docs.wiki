@@ -21,7 +21,7 @@ _get-bot-message_ - запрос сообщения, запрос от бота
 
 ```ruby
   var callback = function (data) {
-    if(data.id){ // error
+    if(data){ // error
       ...
     }
     var cidType  = data.cidType,   // undefined
