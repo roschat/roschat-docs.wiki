@@ -267,7 +267,7 @@ var detail = {
 };
 ```
 ***
-#messageChangesList
+# messageChangesList
 ### Описание
 Список изменений истории сообщений.
 Список представляет из себя массив изменений сообщения [messageChanges](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageChanges). 
