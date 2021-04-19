@@ -22,17 +22,16 @@ _get-bot-chats-changes_ - запрос изменений списка чато�
 ```ruby
   var callback = function (data) {
     if(data && data.length){
-      var cidType  = data[0].cidType;   // undefined
+      var cidType  = data[0].cidType;   // 'group'
       var cid      = data[0].cid;       // 16
-      var id       = data[0].id;        // 156
-      var dataType = data[0].dataType;  // 'data'
-      var dataBody = data[0].data;      // '{\'type\': \'text\', \'text\': \'Привет, это я!\'}'
-      var senderId = data[0].senderId;  // 23
-      var replyId  = data[0].replyId;   // undefined
-      var time     = data[0].time;      // 200
-      var receivedTime = data[0].receivedTime;  // 15
-      var watchedTime  = data[0].watchedTime;   // undefined
-      var deletedTime  = data[0].deletedTime;   // undefined
+      var rev      = data[0].rev;       // 48
+      var name     = data[0].name;      // 'Group A'
+      var icon     = data[0].icon;      // ''
+      var contacts = data[0].contacts;  // [{cid:1, privilege:'admin'}]
+      var settings = data[0].settings;  // '{}'
+      var pinMessage   = data[0].pinMessage;   // 0
+      var chatKeyboard = data[0].chatKeyboard; // undefined
+      var lastMessage  = data[0].lastMessage// {id:156, dataType:'text', text:'Привет, это я!', senderId:23, time:200, receivedTime:62}
     }
   };
   
