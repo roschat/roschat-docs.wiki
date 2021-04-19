@@ -189,8 +189,8 @@ var list = [
   name: 'Group A', 
   icon: '', 
   contacts:[{cid:1, privilege:'admin'}], 
-  settings: {}
-  pinMessage: 0
+  settings: {},
+  pinMessage: 0,
   chatKeyboard: undefined,
   lastMessage: {
     id: 156,
