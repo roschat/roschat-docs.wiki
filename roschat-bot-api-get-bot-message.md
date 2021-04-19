@@ -17,7 +17,7 @@ _get-bot-message_ - запрос сообщения, запрос от бота
 ## Параметры ответа
 | Название  | Тип    | Описание                                                        |
 |-----------|--------|-----------------------------------------------------------------|
-| _message_ | [message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#message) | Сообщение чата. |
+| _message_ | [message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#message) | Сообщение чата |
 
 ```ruby
   var callback = function (data) {
