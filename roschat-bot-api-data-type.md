@@ -222,7 +222,7 @@ var list = [ {
 | _name_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Название беседы. По умолчанию пустое. |
 | _icon_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Логотип беседы. По умолчанию пустое. |
 | _lastMessage_ | [message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#message)| Последнее сообщение в чате кроме полей cidType, cid. По умолчанию пустое. |
-| _contacts_ | [chatContacts](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatContacts)| Участники группы. По умолчанию пустое, для типа 'user'. |
+| _contacts_ | [chatContactList](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatContactList)| Участники группы. По умолчанию пустое, для типа 'user'. |
 | _settings_ | [chatSettings](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatSettings)| Настройки чата. По умолчанию пустое. |
 | _chatKeyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура чата, по умолчанию пустое |
 
@@ -250,6 +250,21 @@ var chat = {
   }
 };
 ```
+***
+# chatContactList
+### Описание
+Список участников группового чата.
+Список представляет из себя массив контактов чата [chatContact](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatContact).
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var list = [{
+  cid: 16,
+  privilege: 'admin'
+}];
+```
+
 ***
 # messageList
 ### Описание
