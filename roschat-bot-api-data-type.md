@@ -270,7 +270,7 @@ var detail = {
 #messageChangesList
 ### Описание
 Список изменений истории сообщений.
-Список представляет из себя массив изменений сообщения [messageChanges](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageDetail). 
+Список представляет из себя массив изменений сообщения [messageChanges](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageChanges). 
 ### Тип данных
 [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
 ### Пример
