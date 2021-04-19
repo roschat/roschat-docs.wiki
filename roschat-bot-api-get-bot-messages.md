@@ -19,4 +19,4 @@ _get-bot-messages_ - запрос истории сообщений, запро�
 ## Параметры ответа
 | Название  | Тип    | Описание                                                        |
 |-----------|--------|-----------------------------------------------------------------|
-| _list_    | [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#message)    | Список сообщений |
+| _list_    | [messageList](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageList)    | Список сообщений |
