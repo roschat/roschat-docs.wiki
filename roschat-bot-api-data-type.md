@@ -244,9 +244,9 @@ var msg = {
 var list = [{cid: 1, receivedTime: 62}, {cid: 32, receivedTime: 435}, {cid: 45, receivedTime: 102}];
 ```
 ***
-# message
+# messageDetail
 ### Описание
-Сообщение чата. 
+Детали сообщения группового чата. 
 ### Тип данных
 [object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
 ### Параметры
