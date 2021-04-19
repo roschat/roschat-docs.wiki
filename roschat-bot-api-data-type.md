@@ -182,7 +182,7 @@ var size = {
 [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
 ### Пример
 ```ruby
-var list = [
+var list = [ {
   cidType: 'group',
   cid: 16,
   rev: 48,
@@ -222,22 +222,30 @@ var list = [
 | _icon_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Логотип беседы. По умолчанию пустое. |
 | _contacts_ | [chatContacts](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatContacts)| Участники группы. По умолчанию пустое, для типа 'user'. |
 | _settings_ | [chatSettings](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatSettings)| Настройки чата. По умолчанию пустое. |
-| _chatKeyboard_ | | Клавиатура чата. |
+| _chatKeyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура чата, по умолчанию пустое |
 
 ### Пример
 ```ruby
-var msg = {
-  cidType: 'user',
+var chat = {
+  cidType: 'group',
   cid: 16,
-  id: 156,
-  dataType: 'data',
-  text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
-  senderId: 23,
-  replyId: undefined,
-  time: 200,
-  receivedTime: 62,
-  watchedTime: undefined,
-  deletedTime: undefined
+  rev: 48,
+  name: 'Group A', 
+  icon: '', 
+  contacts:[{cid:1, privilege:'admin'}], 
+  settings: {},
+  pinMessage: 0,
+  chatKeyboard: undefined,
+  lastMessage: {
+    id: 156,
+    dataType: 'data',
+    text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
+    senderId: 23,
+    replyId: undefined,
+    time: 200,
+    receivedTime: 62,
+    deletedTime: undefined
+  }
 };
 ```
 ***
