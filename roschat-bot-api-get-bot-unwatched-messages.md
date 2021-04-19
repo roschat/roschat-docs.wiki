@@ -11,7 +11,7 @@ _get-bot-unwatched-messages_ - запрос входящих не просмот
 ## Параметры запроса
 | Название   | Тип      | Описание                                                        |
 |------------|----------|-----------------------------------------------------------------|
-| _listUnwatched_  | [arrayInt](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#arrayInt) | Идентификаторы сообщений, которые непросмотрены у бота |
+| _listUnwatched_  | [arrayInt](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#arrayInt) | Идентификаторы сообщений, которые не просмотрены у бота |
 
 ## Параметры ответа
 | Название  | Тип    | Описание                                                        |
