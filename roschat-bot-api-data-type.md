@@ -160,6 +160,39 @@ var size = {
 | _'data'_             | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'unstored'_         | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
+***
+
+# message
+### Описание
+Сообщение чата. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
+| _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы, по умолчанию 'user'|
+| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы                                            |
+| _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
+| _dataType_ | [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype) | Тип данных сообщения, по умолчанию 'text'    |
+| _data_     | [dataBody](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databody)   | Данные сообщения                                                |
+| _senderId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор контакта отправителя. Отсутствует для системных сообщений [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
+| _replyId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения, на которое сформирован ответ, по умолчанию отсутствует |
+| _receivedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента получения сообщения. Если отсутствует, значит сообщение еще не получено. |
+| _watchedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента просмотра сообщения. Если отсутствует, значит сообщение еще не просмотрено. |
+| _deletedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента удаления сообщения. Если отсутствует, значит сообщение еще не удалено. |
+### Пример
+```ruby
+var msg = {
+  cidType: 'user',
+  cid: 16,
+  id: 156,
+  dataType: 'data',
+  text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
+  senderId: 23,
+  replyId: undefined,
+  receivedTime: 62,
+  deletedTime: undefined
+};
 
 ***
 # acsLocationsEntry
