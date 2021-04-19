@@ -259,7 +259,7 @@ var list = [{cid: 1, receivedTime: 62}, {cid: 32, receivedTime: 435}, {cid: 45, 
 
 ### Пример
 ```ruby
-var msg = {
+var detail = {
   cid: 32,
   receivedTime: 62,
   watchedTime: undefined,
