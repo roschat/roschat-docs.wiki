@@ -215,11 +215,13 @@ var list = [ {
 |------------|----------|-----------------------------------------------------------------|
 | _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип чата, по умолчанию 'user'.|
 | _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор чата. |
-| _rev_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Номер ревизии чыта. |
+| _rev_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Номер ревизии чата. |
 | _deleted_  | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool)    | Флаг удаления беседы. По умолчанию - false. |
 | _readOnly_ | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool)    | Режим беседы "только для чтения". Изменение свойства доступно только для администратора. По умолчанию - false. |
+|_pinMessage_| [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор прикреплённого сообщения. Для открепления сообщения, устанавливается равным 0. По умолчанию отсутствует. |
 | _name_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Название беседы. По умолчанию пустое. |
 | _icon_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Логотип беседы. По умолчанию пустое. |
+| _lastMessage_ | [message](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#message)| Последение сообщение в чате кроме полей cidType, cid. По умолчанию пустое. |
 | _contacts_ | [chatContacts](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatContacts)| Участники группы. По умолчанию пустое, для типа 'user'. |
 | _settings_ | [chatSettings](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatSettings)| Настройки чата. По умолчанию пустое. |
 | _chatKeyboard_ | [keyboard](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#keyboard) | Клавиатура чата, по умолчанию пустое |
