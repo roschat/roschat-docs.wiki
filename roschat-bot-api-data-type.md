@@ -259,11 +259,42 @@ var chat = {
 [array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
 ### Пример
 ```ruby
-var list = [{
+var contacts = [{
   cid: 16,
   privilege: 'admin'
 }];
 ```
+
+***
+# chatContact
+### Описание
+Контакт чата. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
+| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор контакта. |
+| _privilege_  | [chatPrivilege](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatPrivilege) | Привелегия контакта. По умолчанию 'user'. |
+
+### Пример
+```ruby
+var contact = {
+  cid: 16,
+  privilege: 'admin'
+};
+```
+***
+# chatPrivilege
+### Описание
+Привелегия контакта в групповом чате.
+### Тип данных
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+### Диапазон
+| Значение   | Описание             |
+|------------|----------------------|
+| _'user'_   | Участник группы      |
+| _'admin'_  | Администратор группы |
 
 ***
 # messageList
