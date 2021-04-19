@@ -14,9 +14,8 @@ _get-bot-messages_ - запрос истории сообщений, запро�
 | _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы                                            |
 | _id_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения |
 | _dataType_ | [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype) | Тип данных сообщения, по умолчанию 'text'    |
-| _data_     | [dataBody](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databody)   | Данные сообщения                                                |
-| _senderId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор контакта отправителя. Отсутствует для системных сообщений [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
-| _replyId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения, на которое сформирован ответ, по умолчанию отсутствует |
-| _receivedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента получения сообщения. Если отсутствует, значит сообщение еще не получено. |
-| _watchedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента просмотра сообщения. Если отсутствует, значит сообщение еще не просмотрено. |
+| _beginId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор, с которого начинается выборка сообщений. Если 0 – то с последней записи. По умолчанию 0. |
+| _endId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор, которым будет завершена выборка сообщений. Если 0 – то ограничения нет. По умолчанию 0. |
+| _count_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число запрашиваемых записей. Если 0 – то все записи. По умолчанию 0. |
+
 
