@@ -178,6 +178,7 @@ var list = [{
   text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
   senderId: 23,
   replyId: undefined,
+  time: 200,
   receivedTime: 62,
   deletedTime: undefined
 }];
@@ -198,6 +199,7 @@ var list = [{
 | _data_     | [dataBody](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#databody)   | Данные сообщения                                                |
 | _senderId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор контакта отправителя. Отсутствует для системных сообщений [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
 | _replyId_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообщения, на которое сформирован ответ, по умолчанию отсутствует |
+| _time_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента отправки сообщения |
 | _receivedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента получения сообщения. Если отсутствует, значит сообщение еще не получено. |
 | _watchedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента просмотра сообщения. Если отсутствует, значит сообщение еще не просмотрено. |
 | _deletedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента удаления сообщения. Если отсутствует, значит сообщение еще не удалено. |
@@ -211,7 +213,8 @@ var msg = {
   dataType: 'data',
   text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
   senderId: 23,
-  replyId: undefined,
+  replyId: undefined,,
+  time: 200,
   receivedTime: 62,
   deletedTime: undefined
 };
