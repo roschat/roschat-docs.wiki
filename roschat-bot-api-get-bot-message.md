@@ -30,7 +30,8 @@ _get-bot-message_ - запрос сообщения, запрос от бота
     var dataType = data.dataType,  // 'data'
     var dataBody = data.data,      // '{\'type\': \'text\', \'text\': \'Привет, это я!\'}'
     var senderId = data.senderId,  // 23
-    var replyId  = data.replyId    // undefined
+    var replyId  = data.replyId,   // undefined
+    var time     = data.time,      // 200
     var receivedTime = data.receivedTime  // 15
     var watchedTime  = data.watchedTime   // undefined
     var deletedTime  = data.deletedTime   // undefined
