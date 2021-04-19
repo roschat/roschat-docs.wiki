@@ -12,7 +12,7 @@ _get-bot-messages-last-revision_ - запрос последней ревизи�
 ## Параметры ответа
 | Название      | Тип    | Описание                         |
 |---------------|--------|----------------------------------|
-|   _rev_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | последняя ревизия изменений |
+|   _rev_       | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Последняя ревизия изменений. |
 
 ## Пример
 
