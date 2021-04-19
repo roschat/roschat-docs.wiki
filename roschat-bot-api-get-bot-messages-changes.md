@@ -12,7 +12,7 @@ _get-bot-messages-changes_ - запрос изменений истории со
 |------------|----------|-----------------------------------------------------------------|
 | _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип беседы |
 | _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор беседы |
-| _minRev_   | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Номер ревизии, начиная с которой проивести выборку изменений. По умолчанию 0. |
+| _minRev_   | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Номер ревизии, начиная с которой произвести выборку изменений. По умолчанию 0. |
 | _endId_    | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор сообшения, которым будет завершена выборка изменений. Если 0 – то ограничения нет. По умолчанию 0. |
 
 
