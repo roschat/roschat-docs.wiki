@@ -34,8 +34,10 @@
 * [get-bot-messages-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-messages-last-revision) - Запрос последней ревизии истории сообщений.
 * [get-bot-unwatched-messages](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-unwatched-messages) - Запрос входящих непросмотренных сообщений.
 
-## Чаты
-...
+## Беседы
+
+* [get-bot-chats-changes](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-get-bot-chats-changes) - Запрос изменений списка бесед.
+* [get-bot-chats-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-get-bot-chats-last-revision) - Запрос последней ревизии бесед.
 
 ## Клавиатура
 
