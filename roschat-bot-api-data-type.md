@@ -160,8 +160,8 @@ var size = {
 | _'data'_             | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'unstored'_         | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
-***
 
+***
 # message
 ### Описание
 Сообщение чата. 
@@ -180,6 +180,7 @@ var size = {
 | _receivedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента получения сообщения. Если отсутствует, значит сообщение еще не получено. |
 | _watchedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента просмотра сообщения. Если отсутствует, значит сообщение еще не просмотрено. |
 | _deletedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента удаления сообщения. Если отсутствует, значит сообщение еще не удалено. |
+
 ### Пример
 ```ruby
 var msg = {
@@ -194,7 +195,6 @@ var msg = {
   deletedTime: undefined
 };
 ***
-
 # acsLocationsEntry
 ### Описание
 Запись прохода через терминал СКУД. 
