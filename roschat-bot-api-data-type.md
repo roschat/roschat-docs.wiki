@@ -193,8 +193,8 @@ var msg = {
   receivedTime: 62,
   deletedTime: undefined
 };
-
 ***
+
 # acsLocationsEntry
 ### Описание
 Запись прохода через терминал СКУД. 
