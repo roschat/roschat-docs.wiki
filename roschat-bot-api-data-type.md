@@ -205,6 +205,42 @@ var list = [
 }];
 ```
 ***
+# chat
+### Описание
+Чат группы/пользовтеля. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
+| _cidType_  | [cidType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#cidtype) | Тип чата, по умолчанию 'user'.|
+| _cid_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Идентификатор чата. |
+| _rev_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Номер ревизии чыта. |
+| _deleted_  | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool)    | Флаг удаления беседы. По умолчанию - false. |
+| _readOnly_ | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool)    | Режим беседы "только для чтения". Изменение свойства доступно только для администратора. По умолчанию - false. |
+| _name_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Название беседы. По умолчанию пустое. |
+| _icon_     | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)| Логотип беседы. По умолчанию пустое. |
+| _contacts_ | [chatContacts](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatContacts)| Участники группы. По умолчанию пустое, для типа 'user'. |
+| _settings_ | [chatSettings](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#chatSettings)| Настройки чата. По умолчанию пустое. |
+| _chatKeyboard_ | | Клавиатура чата. |
+
+### Пример
+```ruby
+var msg = {
+  cidType: 'user',
+  cid: 16,
+  id: 156,
+  dataType: 'data',
+  text: '{\'type\': \'text\', \'text\': \'Привет, это я!\'}',
+  senderId: 23,
+  replyId: undefined,
+  time: 200,
+  receivedTime: 62,
+  watchedTime: undefined,
+  deletedTime: undefined
+};
+```
+***
 # messageList
 ### Описание
 Список сообщений.
