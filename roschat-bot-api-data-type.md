@@ -250,6 +250,27 @@ var chat = {
   }
 };
 ```
+
+***
+# chatSettings
+### Описание
+Настройки беседы бота. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
+| _marked_   | [bool](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#bool) | Флаг отметки того, что чат не прочитан |
+| _mute_     | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Дата/время выставленного режима 'Без звука' в формате Unix-time. По умолчанию пусто. |
+
+### Пример
+```ruby
+var settings = {
+  marked: false,
+  mute: 1537445765
+};
+```
+
 ***
 # chatContactList
 ### Описание
