@@ -267,6 +267,42 @@ var detail = {
 };
 ```
 ***
+#messageChangesList
+### Описание
+Список изменений истории сообщений.
+Список представляет из себя массив изменений сообщения [messageChanges](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#messageDetail). 
+### Тип данных
+[array](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#array)
+### Пример
+```ruby
+var list = [{id: 102, rev: 51, receivedTime: 62}];
+```
+***
+# messageChanges
+### Описание
+Изменения сообщения. 
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название   | Тип      | Описание                                                        |
+|------------|----------|-----------------------------------------------------------------|
+| _id_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)       | Идентификатор сообщения. |
+| _rev_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Номер ревизии сообщения. |
+| _receivedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)     | Число секунд с момента получения сообщения. Если отсутствует, значит сообщение еще не получено. |
+| _watchedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента просмотра сообщения. Если отсутствует, значит сообщение еще не просмотрено. |
+| _deletedTime_  | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)      | Число секунд с момента удаления сообщения. Если отсутствует, значит сообщение еще не удалено. |
+
+### Пример
+```ruby
+var сhanges = {
+  id: 102,
+  rev: 51,
+  receivedTime: 62,
+  watchedTime: undefined,
+  deletedTime: undefined
+};
+```
+***
 # acsLocationsEntry
 ### Описание
 Запись прохода через терминал СКУД. 
