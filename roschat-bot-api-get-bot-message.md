@@ -24,17 +24,17 @@ _get-bot-message_ - запрос сообщения, запрос от бота
     if(!data){ // error
       ...
     }
-    var cidType  = data.cidType,   // undefined
-    var cid      = data.cid,       // 16
-    var id       = data.id,        // 156
-    var dataType = data.dataType,  // 'data'
-    var dataBody = data.data,      // '{\'type\': \'text\', \'text\': \'Привет, это я!\'}'
-    var senderId = data.senderId,  // 23
-    var replyId  = data.replyId,   // undefined
-    var time     = data.time,      // 200
-    var receivedTime = data.receivedTime  // 15
-    var watchedTime  = data.watchedTime   // undefined
-    var deletedTime  = data.deletedTime   // undefined
+    var cidType  = data.cidType;   // undefined
+    var cid      = data.cid;       // 16
+    var id       = data.id;        // 156
+    var dataType = data.dataType;  // 'data'
+    var dataBody = data.data;      // '{\'type\': \'text\', \'text\': \'Привет, это я!\'}'
+    var senderId = data.senderId;  // 23
+    var replyId  = data.replyId;   // undefined
+    var time     = data.time;      // 200
+    var receivedTime = data.receivedTime;  // 15
+    var watchedTime  = data.watchedTime;   // undefined
+    var deletedTime  = data.deletedTime;   // undefined
   };
   
   socket.emit('get-bot-message', { 
