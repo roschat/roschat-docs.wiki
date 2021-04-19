@@ -31,7 +31,7 @@ _get-bot-chats-changes_ - запрос изменений списка чато�
       var settings = data[0].settings;  // '{}'
       var pinMessage   = data[0].pinMessage;   // 0
       var chatKeyboard = data[0].chatKeyboard; // undefined
-      var lastMessage  = data[0].lastMessage// {id:156, dataType:'text', text:'Привет, это я!', senderId:23, time:200, receivedTime:62}
+      var lastMessage  = data[0].lastMessage;  // {id:156, dataType:'text', text:'Привет, это я!', senderId:23, time:200, receivedTime:62}
     }
   };
   
