@@ -173,7 +173,7 @@ var size = {
 | _'unstored'_         | Cериализованным в строку JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
 | _'system'_           | Cериализованным в строку JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
 
-> [!NOTE]
+> **Примечание**
 > Сообщение должно быть в строковом виде с форматированием аналогичным результату работы функции [JSON.stringify()](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
 
 ***
