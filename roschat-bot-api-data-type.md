@@ -166,12 +166,12 @@ var size = {
 [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string), в зависимости от значения [dataType](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#datatype), имеет соответствующий формат сообщения.
 
 ### Диапазон
-| Заначение _dataType_ | Формат сообщения     |
+| Значение _dataType_  | Формат сообщения     |
 |----------------------|----------------------|
 | _'text'_             | Текстовое сообщение [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)  |
-| _'data'_             | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
-| _'unstored'_         | Cериализованным JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
-| _'system'_           | Cериализованным JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
+| _'data'_             | Cериализованным в строку JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
+| _'unstored'_         | Cериализованным в строку JSON-объект [dataBodyData](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-data#databodydata) |
+| _'system'_           | Cериализованным в строку JSON-объект [dataBodySystem](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-body-system#databodysystem) |
 
 ***
 # chatList
