@@ -30,7 +30,6 @@
 * [send-message](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-send-message) - Отправка сообщения.
 * [edit-message](https://github.com/roschat/roschat-docs/wiki/roschat-client-edit-send-message) - Редактирование сообщения.
 * [message-event](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-message-event) - Уведомление об отправке/получении сообщения.
-
 * [set-message-received](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-set-message-received) - Отправить статус сообщение получено.
 * [set-message-watched](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-set-message-watched) - Отправить статус сообщение просмотрено.
 * [set-message-deleted](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-set-message-deleted) - Отправить статус сообщение удалено.
@@ -38,7 +37,6 @@
 * [message-change-event](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-message-change-event) - Уведомление об изменении сообщения.
 * [message-update-event](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-message-update-event) - Уведомление об изменении содержимого сообщения.
 * [message-reaction-event](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-message-reaction-event) - Уведомление о реакции на сообщение.
-
 * [get-messages](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-get-messages) - Запрос истории сообщений.
 * [get-message](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-get-message) - Запрос сообщенийя.
 * [get-message-details](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-get-message-details) - Запрос деталей сообщения для группового чата.
@@ -53,8 +51,6 @@
 * [change-chat](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-change-chat) - Изменение параметров чата.
 * [delete-chat](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-delete-chat) - Удаление чата и всех сообщений.
 * [exit-chat](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-exit-chat) - Выход из чата.
-
 * [get-chats-changes](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-get-chats-changes) - Запрос изменений в списке чатов.
 * [get-chats-last-revision](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-get-chats-last-revision) - Запрос последней ревизии чатов.
-
 * [chat-change-event](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-chat-change-event) - Уведомление об изменении чата.
