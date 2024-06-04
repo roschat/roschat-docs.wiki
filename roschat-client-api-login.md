@@ -19,22 +19,29 @@ _login_ - Авторизация. Запрос от клиента.
 ## Параметры ответа
 | Название  | Тип    | Описание                                                        |
 |-----------|--------|-----------------------------------------------------------------|
-| _id_      | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)    | ид. сообщения. Если id отсутствует, значит не удалось отправить |
+| _error_       | [errorSession2](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-error#errorSession2) | Ошибка, по умолчанию ошибок нет. |
+| _uid_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int)	| Идентификатор пользователя. |
+| _APILevel_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Номер версии API сервера. По умолчанию 0. |
+| _status_ | [sessionStatus](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#sessionStatus) | Статус авторизации. |
+| _tokens_ | [oauth2LoginParams](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#oauth2LoginParams) | Токены для повторной авторизации. Возвращаются для oath2Type 'roschat' при первом входе по логину/паролю и после обновления токенов. |
 
 
 ## Пример
 
 ```ruby
   var callback = function (data) {
-    if(!data.id){ // error
-      ...
+    if(data.error){
+      var err = data.error; // "bad-login-psw"
     }
+    const uid = data.uid; // 123
+    const status = data.status; // "ok"
+    const oauth2 = data.tokens; // {"type": "avanpost", "access_token": "eyJhbG...", "refresh_token": "c71OcA..."}
+    const ServerAPILevel = data.APILevel; // 16
   };
   
-  var dataBody = '{\'type\': \'text\', \'text\': \'Привет, это я!\', \'keyboard\': [ [{\'text\':\'я кнопка сообщения\'}] ]}';
-  socket.emit('send-bot-message', { 
-    cid: 16,
-    dataType: 'data', 
-    data: dataBody
+  socket.emit('login', { 
+    "login":"Петров",
+    "password":"123456", 
+    "client": "ios"
   }, callback);
 ```
