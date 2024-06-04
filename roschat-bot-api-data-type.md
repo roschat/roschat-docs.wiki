@@ -540,3 +540,16 @@ var journal = [
   { from: 1406012520, to: 1406534520, status: 'vacation', text: 'Отпуск' }
 ];
 ```
+***
+# sessionClientType
+### Описание
+Тип сессии клиента.
+### Тип данных
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+### Диапазон
+| Значение       | Описание             |
+|----------------|----------------------|
+| _'pc'_         | Компьютерный клиент  |
+| _'ios'_        | Клиент iOS           |
+| _'android'_    | Клиент Android       |
+| _'browser'_    | Браузер клиент       |
