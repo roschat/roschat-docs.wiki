@@ -17,7 +17,7 @@
 
 ## Шифрование данных
 
-* [get-public-key](./roschat-client-api-get-public-key.md) - Запрос публичного ключа сервера.
+* [get-public-key](./roschat-client-api-get-public-key) - Запрос публичного ключа сервера.
 * [get-public-key](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-get-public-key) - Запрос публичного ключа сервера.
 * [set-session-key](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-set-session-key) - Отправка сессионного ключа для шифрования данных.
 
