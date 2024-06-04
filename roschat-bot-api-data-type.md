@@ -553,3 +553,39 @@ var journal = [
 | _'ios'_        | Клиент iOS           |
 | _'android'_    | Клиент Android       |
 | _'browser'_    | Браузер клиент       |
+***
+# oath2Type
+### Описание
+Тип сервера авторизации.
+### Тип данных
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+### Диапазон
+| Значение       | Описание              |
+|----------------|-----------------------|
+| _'roschat'_    | Встроенный сервер     |
+| _'avanpost'_   | Интеграция "Avanpost" |
+| _'ad'_         | Интеграция "ActiveDirectory" |
+***
+# oauth2LoginParams
+### Описание
+Параметры сервера авторизации
+### Тип данных
+[object](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#object)
+### Параметры
+| Название  | Тип |  Описание      |
+|-----------|-----|----------------|
+| _type_ | [oath2Type](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#oath2Type) | Тип сервера авторизации. |
+| _uid_ | [int](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#int) | Идентификатор пользователя. |
+| _access_token_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Токен доступа. |
+| _refresh_token_ | [string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string) | Токен обновления. |
+
+
+### Пример
+```ruby
+var oauth2LoginParams = {
+  "type": "avanpost",
+  "uid": 1728,
+  "access_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjEifQ...",  
+  "refresh_token": "c71OcADSoFw5iZyFC2GjEmTywP5Urh7BsZROJ5LcYQONMHHL9AaD4pRAdTvp8SLBFL5H7SD742BSqd5a8w"
+};
+```
