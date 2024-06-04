@@ -35,7 +35,7 @@ _login_ - Авторизация. Запрос от клиента.
     }
     const uid = data.uid; // 123
     const status = data.status; // "ok"
-    const oauth2 = data.tokens; // {"type": "avanpost", "access_token": "eyJhbG...", "refresh_token": "c71OcA..."}
+    const oauth2 = data.tokens; // {"type": "avanpost", "roschat": "eyJhbG...", "refresh_token": "c71OcA..."}
     const ServerAPILevel = data.APILevel; // 16
   };
   
