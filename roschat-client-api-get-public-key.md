@@ -21,7 +21,7 @@ _get-public-key_ - запрос публичного ключа, запрос о
 ```ruby
   var callback = function (data) {
     if(data.error){
-      var err = data.error; // "bad-token"
+      var err = data.error; // "unknown"
     }
     const publicKey = data.publicKey; // "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAv5nDL0f0....YIUINMtKohdMLPJxLt1rosCAwEAAQ==\n-----END PUBLIC KEY-----\n"
   };
