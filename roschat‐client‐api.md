@@ -23,7 +23,7 @@
 ## Открытие сессии
 
 * [login](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-login) - Запрос авторизации пользователя.
-* [logout](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-login) - Запрос закрытия сессии пользователя.
+* [logout](https://github.com/roschat/roschat-docs/wiki/roschat-client-api-logout) - Запрос закрытия сессии пользователя.
 
 ## Обмен сообщениями
 
