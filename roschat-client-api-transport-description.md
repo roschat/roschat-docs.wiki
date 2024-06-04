@@ -1,9 +1,9 @@
 # Транспортное шифрование
-
+![](https://github.com/roschat/roschat-docs/blob/master/docs/images/api_tans_1.png)
 Рис.1 Передача клиенту открытого ключа шифрования RSA.
-
+![](https://github.com/roschat/roschat-docs/blob/master/docs/images/api_tans_2.png)
 Рис.2 Передача серверу зашифрованного сессионного ключа.
-
+![](https://github.com/roschat/roschat-docs/blob/master/docs/images/api_tans_3.png)
 Рис.3 Шифрование данных с использованием сессионного ключа.
 
 ## Описание:
@@ -21,7 +21,7 @@
 ## Шифрование данных
 * Алгоритм шифрования AES-256, ключом шифрования является сессионный ключ.
 ## Пример зашифрованных данных
-
+![](https://github.com/roschat/roschat-docs/blob/master/docs/images/api_tans_4.png)
 Рис.4 Пример отображения в консоли браузера НЕ зашифрованного трафика для web-клиента РОСЧАТ.
-
+![](https://github.com/roschat/roschat-docs/blob/master/docs/images/api_tans_5.png)
 Рис.5 Пример отображения в консоли браузера зашифрованного трафика для web-клиента РОСЧАТ.
