@@ -541,6 +541,19 @@ var journal = [
 ];
 ```
 ***
+# sessionStatus
+### Описание
+Статус сессии клиента.
+### Тип данных
+[string](https://github.com/roschat/roschat-docs/wiki/roschat-bot-api-data-type#string)
+### Диапазон
+| Значение       | Описание             |
+|----------------|----------------------|
+| _'ok'_ | Успешная авторизация |
+| _'pin-required'_ | Требуется ввод кода авторизации |
+| _'relogin-required'_ | Требуется повторная авторизация |
+| _'error'_ | Ошибка |
+***
 # sessionClientType
 ### Описание
 Тип сессии клиента.
